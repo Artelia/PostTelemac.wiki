@@ -163,7 +163,6 @@ Within the movie, you can add a graph with a moving line for showing the time of
 After the g) step, a first image is created in the selafin file's directory, to have a preview of the movie's appearence. At the end of the movie's creation, the movie is pasted in the selafin file's directory.
      
 <h2><a name="T46"></a>Max tool</h2>
-****for Windows only****
     
 Click (1) to generate  a selafin file containing the maximum of each parameters.     
 The file will be pased in the selafin file directory.
