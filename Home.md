@@ -1,8 +1,9 @@
 # Plugin PostTelemac
     
 
-<img src="https://github.com/ArteliaTelemac/QGIS/tree/master/help_github/images/PostTelemac_title.png" alt="PostTelemac_title" width="700">
-<img src="https://github.com/ArteliaTelemac/QGIS/tree/master/help_github/images/ARTELIA.jpg" alt="PostTelemac_title" width="150">
+
+<img src="https://github.com/ArteliaTelemac/QGIS/raw/master/help_github/images/PostTelemac_title.png" alt="PostTelemac_title" width="700">
+<img src="https://github.com/ArteliaTelemac/QGIS/raw/master/help_github/images/ARTELIA.jpg" alt="PostTelemac_title" width="150">
 
 Summary:  
 <a href="#T1">1. General presentation   </a>  
@@ -23,7 +24,7 @@ Summary:
    
 <h1><a name="T1"></a>General presentation</h1>
 
-<img src="https://github.com/ArteliaTelemac/QGIS/raw/master/help/images/PostTelemac_intro.png" alt="PostTelemac_intro" width="400">
+<img src="https://github.com/ArteliaTelemac/QGIS/raw/master/help_github/images/PostTelemac_intro.png" alt="PostTelemac_intro" width="400">
     
 The plugin contains three main parts :
     
