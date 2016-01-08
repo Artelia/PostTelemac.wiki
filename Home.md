@@ -54,10 +54,8 @@ Install QGis this way :
         * Matplotlib
         * python-shapely
         * networkx
-
-
-
-
+        * scipy
+        * numpy
 
 Click Next Button and wait for installation.
 
