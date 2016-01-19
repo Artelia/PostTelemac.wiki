@@ -56,6 +56,7 @@ Install QGis this way :
         * networkx
         * scipy
         * numpy
+        * ffmpeg
 
 Click Next Button and wait for installation.
 
