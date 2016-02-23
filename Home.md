@@ -73,7 +73,7 @@ This panel aims to display selafin file data in the QGis map canvas. The functio
 
 1. Loading a selafin file :
     * click (1a) to load a telemac file in Qgis    
-    * The Selafin’CRS choser (1b). ****It’s important to set the CRS of selafin file here. Use the same CRS for the QGis project file because de plugin doesn’t handle with reprojection****.    
+    * The Selafin’CRS choser (1b).     
 2.   Choose the time to be seen in the map canvas here    
 3.  the contour viewer:   
     * 3a : Choose the parameter to display in the map canvas here    
