@@ -85,7 +85,7 @@ This panel aims to display selafin file data in the QGis map canvas. The functio
     * 3d :  The preset classes chooser
     * 3e : You can offset the classes here
     * 3f :  The classes adopted by the viewer are displayed here
-4. the velocity viewer. **** It's enabled only if the name of velocity U and V are declared in  "User_directory\\.PostTelemac\parametres.txt" ****
+4. the velocity viewer. **** It's enabled only if the name of velocity U and V are declared in  "User_directory\\.qgis2\python\plugins\PostTelemac\config\parametres.txt" ****
     * 4a : Chosse to display the velocity vectors here.
     * 4b :The way the velocity vectors are rendered. Three mode are choosable
         * Relative grid : you choose the number of velocity vector viewable in the height of the canvas
